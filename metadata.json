@@ -1,0 +1,6 @@
+{
+  "name": "Senthil Kanitha Koodam",
+  "description": "Senthil Kanitha Koodam (செந்தில் கணித கூடம்) — Bilingual Tamil-English mathematics learning portal for Tamil Nadu school students (Classes 6–12), TNPSC Groups 1–4, and TN TET Papers 1 and 2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
