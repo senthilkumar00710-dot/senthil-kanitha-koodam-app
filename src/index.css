@@ -1,1 +1,29 @@
 @import "tailwindcss";
+/* 1. பின்னணியில் மதுரை மீனாட்சியம்மன் கோவில் கோபுரம் */
+html, body {
+  background-image: linear-gradient(rgba(8, 15, 35, 0.55), rgba(8, 15, 35, 0.65)),
+                    url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Madurai_Meenakshi_Amman_Temple_Gopuram.jpg/1280px-Madurai_Meenakshi_Amman_Temple_Gopuram.jpg') !important;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-attachment: fixed !important;
+  background-repeat: no-repeat !important;
+  min-height: 100vh !important;
+}
+
+/* 2. கோவில் படத்தை மறைக்கும் நீல நிறப் பின்னணிகளை நீக்குதல் */
+#root, #root > div, main, section, header, footer,
+[class*="bg-slate-"], [class*="bg-blue-"], [class*="bg-gray-"], [class*="from-"] {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+/* 3. SKK லோகோ 3D-யில் சுழல (Spin) */
+header img {
+  animation: skkLogoSpin 8s linear infinite !important;
+  border-radius: 50% !important;
+}
+
+@keyframes skkLogoSpin {
+  0% { transform: rotateY(0deg); }
+  100% { transform: rotateY(360deg); }
+}
