@@ -336,7 +336,54 @@ function createDefaultSamplePosters(): DailyMathsPoster[] {
             createdAt: now - 3600000 * 1,
             qrStampVersion: CURRENT_QR_STAMP_VERSION
         }
-    ];
+  },
+  {
+    id: 'poster-2026-12-23',
+    subtitle: 'கூட்டுத் தொடர் (Arithmetic Progression - AP) - 10-ஆம் வகுப்பு, TN TET, TNPSC',
+    imageDataUrl: '',
+    fileName: 'poster_23_12_2026.png',
+    dateLabel: '23.12.2026',
+    createdAt: now - 3600000 * 5,
+    qrStampVersion: CURRENT_QR_STAMP_VERSION
+  },
+  {
+    id: 'poster-2026-12-24',
+    subtitle: 'சதவீதம் (Percentage) - 7 & 8-ஆம் வகுப்பு, TN TET, TNPSC',
+    imageDataUrl: '',
+    fileName: 'poster_24_12_2026.png',
+    dateLabel: '24.12.2026',
+    createdAt: now - 3600000 * 4,
+    qrStampVersion: CURRENT_QR_STAMP_VERSION
+  },
+  {
+    id: 'poster-2026-12-25',
+    subtitle: 'தனிவட்டி (Simple Interest) - 7 & 8-ஆம் வகுப்பு, TN TET, TNPSC',
+    imageDataUrl: '',
+    fileName: 'poster_25_12_2026.png',
+    dateLabel: '25.12.2026',
+    createdAt: now - 3600000 * 3,
+    qrStampVersion: CURRENT_QR_STAMP_VERSION
+  },
+  {
+    id: 'poster-2026-12-26',
+    subtitle: 'வட்டத்தின் பரப்பளவு மற்றும் சுற்றளவு (Area & Circumference of a Circle) - 6 & 9-ஆம் வகுப்பு, TN TET, TNPSC',
+    imageDataUrl: '',
+    fileName: 'poster_26_12_2026.png',
+    dateLabel: '26.12.2026',
+    createdAt: now - 3600000 * 2,
+    qrStampVersion: CURRENT_QR_STAMP_VERSION
+  },
+  {
+    id: 'poster-2026-12-27',
+    subtitle: 'விகிதம் மற்றும் விகிதாசாரம் (Ratio & Proportion) - 6 முதல் 8-ஆம் வகுப்பு, TN TET, TNPSC',
+    imageDataUrl: '',
+    fileName: 'poster_27_12_2026.png',
+    dateLabel: '27.12.2026',
+    createdAt: now - 3600000,
+    qrStampVersion: CURRENT_QR_STAMP_VERSION
+  }
+];
+ ];
 }
 
 const GLOBAL_SHARED_POSTERS_KEY = 'skk_global_shared_posters_v1';
